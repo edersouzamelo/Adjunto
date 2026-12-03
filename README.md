@@ -1,25 +1,21 @@
-# Adjunto 2.0
+# Adjunto 2.0.3
 
-Extensão para Chrome com os módulos Preparar, Adestrar, Atacar, Combater, Apoiar e Defender. Edição 2.0, versão técnica 2.0.2.
+Versão oficial da extensão para Chrome com os módulos Preparar, Adestrar, Atacar, Combater, Apoiar e Defender.
 
-## Download do aplicativo completo
+[Baixar Adjunto 2.0.3 completo](https://raw.githubusercontent.com/edersouzamelo/Adjunto/main/downloads/Adjunto-v2.0.3-Completo.zip)
 
-[**Baixar Adjunto 2.0 completo**](https://raw.githubusercontent.com/edersouzamelo/Adjunto/main/downloads/Adjunto-v2.0-Completo.zip)
+## Novidades
 
-Pacote completo já com o estandarte vertical Pesquisa, com varão, bordado dourado, arrasto livre e recolhimento para aba. Dispensa todos os complementos anteriores. Não contém regras, contas ou documentos de usuários.
+O canal de atualizações consulta os comunicados assinados do desenvolvedor e apresenta avisos no sino. A versão também reconhece políticas de versão mínima para o Combater. A publicação da 2.0.3 não exige atualização obrigatória. O recebimento de comunicados foi confirmado no Chrome. O ciclo de bloqueio e liberação foi testado em simulação e aguarda validação em uso real.
 
-## Instalar
+## Instalação
 
-Extraia o ZIP. Em chrome://extensions, habilite Modo do desenvolvedor e use Carregar sem compactação na pasta Adjunto, onde está manifest.json. Leia e aceite os termos e configure o acesso pelo Módulo Preparar.
+Extraia o ZIP. Em `chrome://extensions`, habilite o modo do desenvolvedor, clique em **Carregar sem compactação** e selecione a pasta Adjunto que contém o manifest.json. Leia os termos e configure o acesso em Preparar.
 
-Para atualizar uma instalação existente: pare a execução, faça backup, substitua os arquivos na mesma pasta e recarregue o cartão existente, sem desinstalar. Instruções completas em COMO-INSTALAR.md dentro do pacote.
+Para atualizar da 2.0.2, pare a execução, faça o backup completo em Adestrar, substitua os arquivos na mesma pasta e recarregue o cartão existente. Confira a versão 2.0.3, a conta e as regras após a atualização. A 2.0.2 precisa desse primeiro passo manual para receber os próximos comunicados.
 
-Baixe o instalador pelo link acima. O Source code automático do GitHub corresponde à árvore deste repositório e não é a pasta pronta para carregar no Chrome.
+Use o pacote completo indicado acima. As opções automáticas de código-fonte do GitHub baixam a árvore do repositório de distribuição.
 
-## Verificação
+SHA-256 do pacote: `3917b10d0b1bc66a04223314c96e5d7d15773d6c8bc4f788840e8b44892c2fbd`.
 
-70 suítes Node aprovadas, sintaxe de 104 JavaScript e referências locais de 13 HTML conferidas. Integridade do ZIP e correspondência do conteúdo instalado verificadas. A redução da demora após encaminhar no SPED ainda depende de medição no ambiente real.
-
-SHA-256 do instalador: `1a4ed33e40e017c4122f36342d0afdbb40994822a8e906508e274e59e25f445d`.
-
-Ferramenta independente de produtividade. O uso continua sujeito à conta, à sessão e aos controles do SPED.
+Ferramenta independente de produtividade. O uso segue as permissões da conta e os controles do SPED.
