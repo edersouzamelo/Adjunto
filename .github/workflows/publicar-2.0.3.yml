@@ -1,0 +1,21 @@
+name: Publicar Adjunto 2.0.3
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publicar-2.0.3.yml']
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fc54461e8a14f4f3242ce82d1e3df0ad6f8182c5
+          persist-credentials: false
+      - name: Verificar e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          (cd downloads && sha256sum -c SHA256SUMS.txt)
+          gh release create v2.0.3 downloads/Adjunto-v2.0.3-Completo.zip --latest --target fc54461e8a14f4f3242ce82d1e3df0ad6f8182c5 --title 'Adjunto 2.0.3' --notes-file README.md
